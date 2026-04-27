@@ -1,0 +1,10 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(dir C:\\\\ClaudeCode\\\\QuizClaudeCodeProjeto *)",
+      "Bash(npm create *)",
+      "PowerShell(npm create *)",
+      "PowerShell(Get-Command *)"
+    ]
+  }
+}
